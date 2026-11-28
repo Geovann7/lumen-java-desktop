@@ -1,0 +1,47 @@
+
+# Maven - arquivos compilados
+target/
+build/
+out/
+*.class
+
+# Maven Wrapper
+!.mvn/wrapper/maven-wrapper.jar
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Visual Studio Code
+.vscode/
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# Dados locais e objetos serializados
+*.dat
+dados/
+
+# Credenciais e configurações locais
+.env
+.env.*
+!.env.example
+
+# Arquivos temporários
+*.tmp
+*.log
+*.bak
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Arquivos compactados
+*.zip
+*.rar
+*.7z
